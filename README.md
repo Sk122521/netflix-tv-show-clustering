@@ -152,6 +152,6 @@ The dataset is included so the notebook runs out of the box. Its licence terms h
 - **Communication**: turning cluster statistics into named segments, a business recommendation and honest limitations
 
 ---
-**Author:** Your Name · [LinkedIn](https://www.linkedin.com/in/<your-profile>) · [Email](mailto:<you@example.com>)
+**Author:** Saket Kumar · [LinkedIn](www.linkedin.com/in/saket-kumar-10460918a) · [Email](Kumarsaket670@gmail.com)
 
 *This was built as a course project. Netflix is used only as the setting; this work is not affiliated with or endorsed by Netflix.*
