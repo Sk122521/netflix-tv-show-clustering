@@ -1,6 +1,6 @@
 # Grouping 2,400 TV Shows Without Labels: Unsupervised Clustering of a Streaming Catalogue
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/<repo-name>/blob/main/Netflix-style-intelligence-learning--Clustering.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sk122521/netflix-tv-show-clustering/blob/main/Netflix-style-intelligence-learning--Clustering.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6%2B-F7931E?logo=scikitlearn&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-2.2%2B-150458?logo=pandas&logoColor=white)
@@ -115,14 +115,14 @@ Groups also hide odd members: some teen-rated shows sit in the kids group, and s
 1. Click the *Open in Colab* badge above.
 2. Add a new cell at the very top and run it. It downloads the dataset from this repository:
    ```python
-   !wget -q https://raw.githubusercontent.com/<your-username>/<repo-name>/main/netflix_titles.csv
+   !wget -q https://raw.githubusercontent.com/Sk122521/netflix-tv-show-clustering/main/netflix_titles.csv
    ```
 3. Choose *Runtime → Run all*.
 
 **Option 2: locally**
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Sk122521/netflix-tv-show-clustering.git
+cd netflix-tv-show-clustering
 pip install -r requirements.txt
 jupyter notebook Netflix-style-intelligence-learning--Clustering.ipynb
 python src/make_figures.py          # optional: rebuild the README figures
@@ -131,7 +131,7 @@ Tested with pandas 3.0.5, scikit-learn 1.9.1, SciPy 1.18 and Python 3.13. Any pa
 
 ## Repository structure
 ```
-<repo-name>/
+netflix-tv-show-clustering/
 ├── Netflix-style-intelligence-learning--Clustering.ipynb   # full analysis, run top to bottom with outputs
 ├── netflix_titles.csv         # the dataset (7,787 titles)
 ├── src/
